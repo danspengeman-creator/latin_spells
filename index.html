@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Latin Spellbook</title>
+  <meta name="description" content="Hear Harry Potter spells in Latin and English and learn what they really mean.">
+  <meta name="theme-color" content="#0e1330">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="eyebrow">A Young Witch's Guide</p>
+    <h1>The Latin Spellbook</h1>
+    <p class="lead">Many spells in Harry Potter are really Latin words. Tap the left button to hear the Latin. Tap the right button to hear what it means in English.</p>
+    <button id="random" class="wand-btn" type="button">&#10024; Cast a random spell</button>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Find a spell">
+      <label class="search">
+        <span class="sr-only">Search spells</span>
+        <input id="search" type="search" placeholder="Search a spell or a meaning..." autocomplete="off">
+      </label>
+      <div id="chips" class="chips" role="group" aria-label="Spell groups"></div>
+      <p id="count" class="count" aria-live="polite"></p>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Spells"></section>
+    <p id="empty" class="empty" hidden>No spells found. Try a different word.</p>
+  </main>
+
+  <footer>
+    <p>Your device reads the Latin with its Italian voice because that is close to how Latin is often pronounced today. Voices are different on every device.</p>
+    <p class="fine">An unofficial fan project made for fun. Harry Potter and all related names belong to J.K. Rowling and Warner Bros. Word origins gathered from Wizarding World, Dictionary.com and the Open University.</p>
+  </footer>
+
+  <script src="spells.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
